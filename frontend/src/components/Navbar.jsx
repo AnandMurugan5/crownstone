@@ -43,7 +43,7 @@ export default function Navbar({ started }) {
             href="#hero"
             data-testid="nav-logo"
             onClick={(e) => go(e, "#hero")}
-            aria-label="Crown Stone Construction — home"
+            aria-label="Thanjai Crown Stone Construction — home"
           >
             <LogoLockup />
           </a>

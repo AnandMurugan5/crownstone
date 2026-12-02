@@ -17,11 +17,11 @@ export const CONTACT = {
   phone2Display: "+91 7448669505",
   phone2Tel: "tel:+917448669505",
   phone2Wa: "917448669505",
-  email: "crownstoneconstraction1@gmail.com",
-  instagramHandle: "@crown_stone_constraction",
-  instagramUrl: "https://www.instagram.com/crown_stone_constraction",
+  email: "thanjaicrownstoneconstruction@gmail.com",
+  instagramHandle: "@thanjai_crown_stone_constraction",
+  instagramUrl: "https://www.instagram.com/thanjai_crown_stone_construct/",
   whatsappMessage:
-    "Hello Crown Stone Construction, I would like to inquire about a project.",
+    "Hello Thanjai Crown Stone Construction, I would like to inquire about a project.",
 };
 
 export const waLink = (number) =>
@@ -284,12 +284,12 @@ export const FOUNDER_PROFILES = [
   {
     name: "Er. S. Suriya Raj",
     initials: "SR",
-    role: "Co-Founder & Director — Engineering & Execution",
+    role: "Founder & Managing Director ",
   },
   {
     name: "Er. K. Hariprasath",
     initials: "HP",
-    role: "Co-Founder & Director — Architecture & Design",
+    role: "Founder & Managing Director",
   },
 ];
 
@@ -299,7 +299,7 @@ export const MARQUEE_ITEMS = [
   "Luxury Residential Villas",
   "2D & 3D Architectural Planning",
   "Turnkey Construction",
-  "Crown Stone Construction",
+  "Thanjai Crown Stone Construction",
   "Tamil Nadu, India",
 ];
 

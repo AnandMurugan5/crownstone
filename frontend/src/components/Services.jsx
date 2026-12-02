@@ -34,7 +34,7 @@ export default function Services() {
               >
                 <motion.img
                   src={s.image}
-                  alt={`${s.title} — Crown Stone Construction`}
+                  alt={`${s.title} — Thanjai Crown Stone Construction`}
                   variants={{ hover: { scale: 1.07 } }}
                   transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
                   className="absolute inset-0 h-full w-full object-cover"

@@ -1,17 +1,17 @@
 export const LogoLockup = ({ light = true, compact = false }) => (
-  <span className="flex items-center gap-3">
+  <span className="flex items-center gap-4">
     <img
       src="/logo.png"
-      alt="Crown Stone Construction logo"
+      alt="Thanjai Crown Stone Construction logo"
       className="h-9 w-auto shrink-0"
     />
     <span className="leading-none">
       <span
-        className={`block font-serif ${compact ? "text-lg" : "text-xl"} font-semibold tracking-wide ${
+        className={`block font-serif ${compact ? "text-lg" : "text-md"} font-semibold tracking-wide ${
           light ? "text-warm" : "text-ink"
         }`}
       >
-        CROWN STONE
+        THANJAI CROWN STONE
       </span>
       <span className="mt-1 block text-[10px] font-medium uppercase tracking-[0.42em] text-gold">
         Construction

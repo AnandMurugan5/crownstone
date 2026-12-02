@@ -13,7 +13,7 @@ export default function About() {
             <SectionHeading eyebrow="About Us" title="Building Trust Through Excellence" />
             <Reveal delay={0.15}>
               <p className="mt-8 max-w-xl text-base leading-relaxed text-ink/70 sm:text-lg">
-                Crown Stone Construction is committed to delivering high-quality
+                Thanjai Crown Stone Construction is committed to delivering high-quality
                 construction, architectural planning, renovation, and interior
                 design solutions. We combine engineering expertise, creative
                 design, and professional execution to transform spaces into
@@ -50,7 +50,7 @@ export default function About() {
                 <div className="absolute -right-3 -top-3 h-full w-full border border-gold/50 sm:-right-5 sm:-top-5" />
                 <motion.img
                   src={IMAGES.aboutMain}
-                  alt="Modern luxury residence built by Crown Stone Construction"
+                  alt="Modern luxury residence built by Thanjai Crown Stone Construction"
                   className="relative aspect-[4/3] w-full object-cover"
                   loading="lazy"
                 />

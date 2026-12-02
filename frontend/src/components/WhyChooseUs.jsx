@@ -24,7 +24,7 @@ export default function WhyChooseUs() {
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <SectionHeading
           eyebrow="Why Choose Us"
-          title="Why Choose Crown Stone Construction?"
+          title="Why Choose Thanjai Crown Stone Construction?"
         />
 
         <div className="mt-14 grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">

@@ -12,7 +12,7 @@ export default function Preloader({ done }) {
         >
           <motion.img
             src="/logo.png"
-            alt="Crown Stone Construction"
+            alt="Thanjai Crown Stone Construction"
             className="h-20 w-auto"
             initial={{ opacity: 0, scale: 0.85, y: 12 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
@@ -24,7 +24,7 @@ export default function Preloader({ done }) {
             transition={{ duration: 1.2, delay: 0.4, ease: "easeOut" }}
             className="mt-6 font-serif text-lg text-warm sm:text-xl"
           >
-            CROWN STONE
+            THANJAI CROWN STONE
           </motion.p>
           <motion.p
             initial={{ opacity: 0 }}

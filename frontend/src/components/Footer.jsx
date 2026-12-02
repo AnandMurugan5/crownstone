@@ -17,11 +17,11 @@ export default function Footer() {
           <div className="lg:col-span-4">
             <img
               src="/logo.png"
-              alt="Crown Stone Construction logo"
+              alt="Thanjai Crown Stone Construction logo"
               className="h-14 w-auto"
             />
             <p className="mt-5 font-serif text-2xl font-semibold text-warm">
-              Crown Stone Construction
+              Thanjai Crown Stone Construction
             </p>
             <p className="mt-2 text-[11px] uppercase tracking-[0.35em] text-gold">
               Building Dreams. Creating Landmarks.
@@ -136,7 +136,7 @@ export default function Footer() {
 
         <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-warm/10 pt-8 text-xs text-warm/40 sm:flex-row">
           <p data-testid="footer-copyright">
-            © {year} Crown Stone Construction. All rights reserved.
+            © {year} Thanjai Crown Stone Construction. All rights reserved.
           </p>
           <p className="text-center sm:text-right">
             Founded by Er. S. Suriya Raj & Er. K. Hariprasath — Tamil Nadu, India

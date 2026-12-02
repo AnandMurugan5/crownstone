@@ -211,7 +211,7 @@ export default function Contact() {
             <Reveal delay={0.4} className="mt-2 flex-1">
               <div className="relative h-full min-h-[240px] border border-gold/25">
                 <iframe
-                  title="Crown Stone Construction location — Tamil Nadu, India"
+                  title="Thanjai Crown Stone Construction location — Tamil Nadu, India"
                   src="https://www.google.com/maps?q=Tamil+Nadu,India&output=embed"
                   className="map-dark h-full min-h-[240px] w-full"
                   loading="lazy"

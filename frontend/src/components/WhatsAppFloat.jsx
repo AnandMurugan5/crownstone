@@ -9,7 +9,7 @@ export default function WhatsAppFloat() {
       data-testid="whatsapp-float-btn"
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Chat with Crown Stone Construction on WhatsApp"
+      aria-label="Chat with Thanjai Crown Stone Construction on WhatsApp"
       initial={{ opacity: 0, scale: 0.5 }}
       animate={{ opacity: 1, scale: 1 }}
       transition={{ delay: 3, duration: 0.5, type: "spring", bounce: 0.45 }}

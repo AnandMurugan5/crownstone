@@ -1,5 +1,5 @@
 {
-  "project_name": "Crown Stone Construction",
+  "project_name": "Thanjai Crown Stone Construction",
   "tagline": "Building Dreams. Creating Landmarks.",
   "brand_identity": {
     "personality": ["Premium", "Trustworthy", "Modern", "Professional", "Innovative", "Customer-focused"],
@@ -52,7 +52,7 @@
       "bg": "#171717",
       "elements": [
         "Kinetic line-by-line reveal animation for 'Building Dreams. Creating Landmarks.'",
-        "Subheadline: From innovative architectural designs to exceptional construction, Crown Stone Construction transforms your vision into reality.",
+        "Subheadline: From innovative architectural designs to exceptional construction, Thanjai Crown Stone Construction transforms your vision into reality.",
         "Primary CTA button: 'Explore Our Services' (Gold filled pill/sharp button with hover glow, data-testid='hero-explore-services-cta')",
         "Secondary CTA button: 'Get a Free Consultation' (Gold outline button with arrow icon, data-testid='hero-free-consultation-cta')",
         "High-resolution architectural hero background image with subtle dark overlay (bg-black/50 gradient)",
@@ -87,7 +87,7 @@
     },
     {
       "id": "why-choose-us",
-      "name": "Why Choose Crown Stone Construction",
+      "name": "Why Choose Thanjai Crown Stone Construction",
       "bg": "#F8F7F3",
       "reasons": [
         {"title": "Experienced Engineering Founders", "desc": "Led directly by qualified civil engineers Er. S. Suriya Raj & Er. K. Hariprasath."},
@@ -157,10 +157,10 @@
     },
     "whatsapp_floating": {
       "phone": "+919751247799",
-      "message": "Hello Crown Stone Construction, I would like to inquire about a project.",
+      "message": "Hello Thanjai Crown Stone Construction, I would like to inquire about a project.",
       "test_id": "whatsapp-float-btn"
     },
-    "editorial_marquee": "BUILDING DREAMS • CREATING LANDMARKS • LUXURY RESIDENTIAL VILLAS • 2D & 3D ARCHITECTURAL PLANNING • TURNKEY CONSTRUCTION • CROWN STONE CONSTRUCTION • TAMIL NADU"
+    "editorial_marquee": "BUILDING DREAMS • CREATING LANDMARKS • LUXURY RESIDENTIAL VILLAS • 2D & 3D ARCHITECTURAL PLANNING • TURNKEY CONSTRUCTION • THANJAI CROWN STONE CONSTRUCTION • TAMIL NADU"
   },
   "image_urls": {
     "hero_bg": "https://images.unsplash.com/photo-1613977257363-707ba9348227?crop=entropy&cs=srgb&fm=jpg&q=85",

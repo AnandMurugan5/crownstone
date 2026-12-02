@@ -41,7 +41,7 @@ export default function Hero({ started }) {
       <motion.div style={{ y: bgY }} className="absolute inset-0">
         <motion.img
           src={IMAGES.hero}
-          alt="Premium modern residential villa designed by Crown Stone Construction"
+          alt="Premium modern residential villa designed by Thanjai Crown Stone Construction"
           initial={{ scale: 1.18 }}
           animate={started ? { scale: 1.08 } : {}}
           transition={{ duration: 2.4, ease: [0.22, 1, 0.36, 1] }}
@@ -63,7 +63,7 @@ export default function Hero({ started }) {
           >
             <span className="h-px w-12 bg-gold" />
             <p className="text-[11px] font-medium uppercase tracking-[0.35em] text-gold sm:text-xs">
-              Crown Stone Construction — Tamil Nadu
+              Thanjai Crown Stone Construction — Tamil Nadu
             </p>
           </motion.div>
         </div>
@@ -86,7 +86,7 @@ export default function Hero({ started }) {
             className="mt-8 max-w-xl text-base leading-relaxed text-warm/75 sm:text-lg"
           >
             From innovative architectural designs to exceptional construction,
-            Crown Stone Construction transforms your vision into reality.
+            Thanjai Crown Stone Construction transforms your vision into reality.
           </motion.p>
         </div>
 
