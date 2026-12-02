@@ -5,7 +5,7 @@ Build a premium, fully responsive single-page business website for Crown Stone C
 
 ## Architecture
 - Frontend: React (CRA + craco), Tailwind CSS, framer-motion (reveals/parallax), lenis (momentum scroll), sonner (toasts), lucide-react + custom SVG icons. Files: src/components/* (Preloader, Navbar, Hero, Marquee, About, Services, WhyChooseUs, Projects, Process, Contact, Footer, WhatsAppFloat, Logo, Reveal), src/data/content.js (single source for all copy/images — gallery easy to update), src/lib/scroll.js.
-- Backend: FastAPI (server.py) — POST /api/enquiries (Pydantic validation: Indian phone regex, EmailStr, service whitelist), saves to MongoDB `enquiries`, then sends email alert via Emergent-managed Resend integration (guarded by _assert_safe_email, fixed server-side template, recipient = OWNER_EMAIL env). GET /api/ health.
+- Backend: FastAPI (server.py) — POST /api/enquiries (Pydantic validation: Indian phone regex, EmailStr, service whitelist), saves to the Supabase Postgres `enquiries` table, then sends email alert via Emergent-managed Resend integration (guarded by _assert_safe_email, fixed server-side template, recipient = OWNER_EMAIL env). GET /api/ health.
 - Env: backend/.env added EMERGENT_EMAIL_KEY, EMAIL_FROM_NAME, EMAIL_REPLY_TO, OWNER_EMAIL. requirements.txt: httpx added.
 
 ## Implemented (2026-11-01)
@@ -13,7 +13,7 @@ Build a premium, fully responsive single-page business website for Crown Stone C
 - Kinetic hero: masked line-by-line reveal, parallax bg, ken-burns, CTAs, credibility chips
 - Gold editorial marquee, premium preloader with crown mark line-draw (logo also used as favicon)
 - 7-card services bento (asymmetric aligned grid), 6-reason Why Choose Us, 13-item filterable portfolio with lightbox detail view, 7-step scroll-linked timeline
-- Enquiry form (name/phone/email/service/location/description) with inline validation, sonner toast, on-site confirmation with reference id; saves to MongoDB
+- Enquiry form (name/phone/email/service/location/description) with inline validation, sonner toast, on-site confirmation with reference id; saves to Supabase
 - Email alert to groundstoneconstarction1@gmail.com wired per Resend playbook (from_name=Crown Stone Construction, reply-to set)
 - Click-to-call ×2, mailto, Instagram, WhatsApp buttons (both numbers) + floating WhatsApp
 - Google Maps embed placeholder ("Serving all of Tamil Nadu"), SEO meta + JSON-LD LocalBusiness, data-testids throughout
@@ -30,4 +30,4 @@ Build a premium, fully responsive single-page business website for Crown Stone C
 - P2: WhatsApp click-to-chat per-service prefill, Instagram feed section
 
 ## Credentials
-- No auth in this app. MongoDB local via MONGO_URL, DB_NAME=test_database.
+- No auth in this app. Supabase Postgres stores enquiries via the `enquiries` table.

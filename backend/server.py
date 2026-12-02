@@ -13,17 +13,15 @@ from dotenv import load_dotenv
 import httpx
 from fastapi import FastAPI, APIRouter, HTTPException
 from starlette.middleware.cors import CORSMiddleware
-from motor.motor_asyncio import AsyncIOMotorClient
 from pydantic import BaseModel, Field, EmailStr, field_validator
 
 
 ROOT_DIR = Path(__file__).parent
 load_dotenv(ROOT_DIR / '.env')
 
-# MongoDB connection
-mongo_url = os.environ['MONGO_URL']
-client = AsyncIOMotorClient(mongo_url)
-db = client[os.environ['DB_NAME']]
+# Supabase connection
+SUPABASE_URL = os.environ['SUPABASE_URL'].rstrip('/')
+SUPABASE_PUBLISHABLE_KEY = os.environ['SUPABASE_PUBLISHABLE_KEY']
 
 # Emergent managed email proxy (constant — never read from env)
 EMAIL_BASE_URL = "https://integrations.emergentagent.com"
@@ -236,7 +234,27 @@ async def create_enquiry(enquiry: EnquiryCreate):
         **enquiry.model_dump(),
         "created_at": datetime.now(timezone.utc).isoformat(),
     }
-    await db.enquiries.insert_one(doc)
+
+    async with httpx.AsyncClient() as client:
+        try:
+            response = await client.post(
+                f"{SUPABASE_URL}/rest/v1/enquiries",
+                json=doc,
+                headers={
+                    "apikey": SUPABASE_PUBLISHABLE_KEY,
+                    "Authorization": f"Bearer {SUPABASE_PUBLISHABLE_KEY}",
+                    "Content-Type": "application/json",
+                    "Prefer": "return=minimal",
+                },
+                timeout=30,
+            )
+            response.raise_for_status()
+        except httpx.HTTPStatusError as e:
+            logger.error(f"Failed to insert enquiry into Supabase: {e.response.status_code} {e.response.text}")
+            raise HTTPException(status_code=500, detail="Failed to save enquiry")
+        except Exception as e:
+            logger.error(f"Enquiry insertion error: {str(e)}")
+            raise HTTPException(status_code=500, detail="Failed to save enquiry")
 
     email_alert = True
     try:
@@ -266,8 +284,3 @@ logging.basicConfig(
     level=logging.INFO,
     format='%(asctime)s - %(name)s - %(levelname)s - %(message)s'
 )
-
-
-@app.on_event("shutdown")
-async def shutdown_db_client():
-    client.close()
