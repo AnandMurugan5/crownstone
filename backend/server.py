@@ -48,6 +48,13 @@ api_router = APIRouter(prefix="/api")
 
 logger = logging.getLogger(__name__)
 
+@app.get("/health")
+async def health_check():
+    return {
+        "status": "healthy",
+        "message": "Application is running successfully",
+        "timestamp": datetime.utcnow().isoformat()
+    }
 
 # ---------- Models ----------
 class EnquiryCreate(BaseModel):
